@@ -82,7 +82,10 @@ export default function App() {
               totalOffersCount={totalOffersCount}
             />
             {/* Daily Offers Carousel (24 al 29 de Noviembre) */}
-            <DailyOffersCarousel />
+            {/* Oculto hasta que lleguen los flyers nuevos: sacar el display none */}
+            <div style={{ display: 'none' }}>
+              <DailyOffersCarousel />
+            </div>
           </>
         )}
 

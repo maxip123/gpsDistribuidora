@@ -61,6 +61,7 @@ export default function HeroDeals({
           {/* Action buttons */}
           <div className="flex flex-wrap items-center gap-2.5 pt-2">
             <button
+              style={{ display: 'none' }}
               onClick={() => {
                 const el = document.getElementById('ofertas-diarias');
                 if (el) el.scrollIntoView({ behavior: 'smooth' });

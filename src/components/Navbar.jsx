@@ -253,6 +253,7 @@ export default function Navbar({
           >
             {/* Direct button to Daily Offers Carousel */}
             <button
+              style={{ display: 'none' }}
               onClick={() => {
                 const el = document.getElementById('ofertas-diarias');
                 if (el) {
