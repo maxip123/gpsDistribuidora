@@ -296,7 +296,7 @@ export default function Navbar({
                         ? 'bg-white/25 text-white'
                         : 'bg-rose-200 text-rose-900'
                     }`}>
-                      23 NOV-28 NOV
+                      30 NOV-05 DIC
                     </span>
                     <span className={`text-[10px] sm:text-[10.5px] font-extrabold px-1.5 py-0.2 rounded-full shrink-0 ${
                       isSelected
