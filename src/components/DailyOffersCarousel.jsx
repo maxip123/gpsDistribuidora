@@ -38,7 +38,7 @@ export default function DailyOffersCarousel() {
 
   // Identify today's day number
   const todayDate = new Date();
-  const currentDayNum = (todayDate.getMonth() === 10) ? todayDate.getDate() : null;
+  const todayIso = `${todayDate.getFullYear()}-${String(todayDate.getMonth() + 1).padStart(2, '0')}-${String(todayDate.getDate()).padStart(2, '0')}`;
 
   // Next & Prev handlers
   const goToNext = useCallback(() => {
@@ -152,7 +152,7 @@ export default function DailyOffersCarousel() {
               </h2>
               <span className="text-[11px] text-slate-400 hidden sm:inline">•</span>
               <span className="text-[11px] font-medium text-slate-600 bg-white px-2 py-0.5 rounded border border-slate-200/70">
-                24 al 29 de Noviembre
+                30 de Noviembre al 8 de Diciembre
               </span>
               <span className="text-[11px] font-semibold text-rose-700 bg-rose-50 px-2 py-0.5 rounded border border-rose-200/70">
                 Únicamente para clientes
@@ -200,7 +200,7 @@ export default function DailyOffersCarousel() {
           <div className="flex items-center gap-1.5 sm:gap-2 overflow-x-auto no-scrollbar scroll-smooth">
             {DAILY_OFFERS.map((offer, idx) => {
               const isActive = idx === currentIndex;
-              const isToday = offer.dayNum === currentDayNum;
+              const isToday = offer.date === todayIso;
 
               return (
                 <button

@@ -61,7 +61,6 @@ export default function HeroDeals({
           {/* Action buttons */}
           <div className="flex flex-wrap items-center gap-2.5 pt-2">
             <button
-              style={{ display: 'none' }}
               onClick={() => {
                 const el = document.getElementById('ofertas-diarias');
                 if (el) el.scrollIntoView({ behavior: 'smooth' });
@@ -69,7 +68,7 @@ export default function HeroDeals({
               className="inline-flex items-center gap-2 px-3.5 py-2 sm:px-4 sm:py-2.5 rounded-xl bg-amber-400 hover:bg-amber-300 text-slate-950 font-bold text-xs sm:text-sm transition-all active:scale-95 cursor-pointer shadow-2xs"
             >
               <Flame className="w-4 h-4 fill-slate-950 text-slate-950" />
-              <span>Ofertas Comprá Ahora (24 al 29 NOV)</span>
+              <span>Ofertas Comprá Ahora (30 NOV al 8 DIC)</span>
             </button>
 
             {onExploreClick && (
