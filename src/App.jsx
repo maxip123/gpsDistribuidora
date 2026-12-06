@@ -81,7 +81,7 @@ export default function App() {
               onExploreClick={handleScrollToCatalog}
               totalOffersCount={totalOffersCount}
             />
-            {/* Daily Offers Carousel (30 de Noviembre al 8 de Diciembre) */}
+            {/* Daily Offers Carousel (9 al 13 de Diciembre) */}
             <DailyOffersCarousel />
           </>
         )}
