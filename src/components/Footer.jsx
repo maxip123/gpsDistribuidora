@@ -2,6 +2,8 @@ import React from 'react';
 import logoImg from '../assets/logo.jpg';
 import { STORE_CONFIG } from '../data/catalog';
 import { Phone, FileDown } from 'lucide-react';
+import { NAVIDAD } from '../data/temporada';
+import { Holly } from './ChristmasDecor';
 
 function InstagramIcon({ className = "w-3.5 h-3.5" }) {
   return (
@@ -23,8 +25,14 @@ function InstagramIcon({ className = "w-3.5 h-3.5" }) {
 
 export default function Footer() {
   return (
-    <footer className="w-full max-w-full overflow-hidden bg-slate-950 text-slate-400 text-xs border-t border-slate-800">
+    <footer className={`w-full max-w-full overflow-hidden bg-slate-950 text-slate-400 text-xs border-t ${NAVIDAD ? 'border-t-4 border-[#b3122e] shadow-[inset_0_1px_0_#e8b64c]' : 'border-slate-800'}`}>
       <div className="max-w-7xl mx-auto px-3 sm:px-6 py-6 sm:py-8">
+        {NAVIDAD && (
+          <p className="flex items-center justify-center gap-2 mb-5 font-['Fraunces'] italic text-[#e8b64c] text-base sm:text-lg text-center">
+            <Holly className="w-8 shrink-0" />
+            Felices fiestas y próspero 2027 les desea G.P.S Distribuciones
+          </p>
+        )}
         <div className="flex flex-col md:flex-row items-center justify-between gap-4 sm:gap-6">
           
           {/* Brand Presentation */}

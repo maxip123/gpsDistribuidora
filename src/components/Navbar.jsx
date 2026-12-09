@@ -18,6 +18,9 @@ import {
   Zap,
   FileDown
 } from 'lucide-react';
+import ChristmasLights from './ChristmasLights';
+import { SantaHat } from './ChristmasDecor';
+import { NAVIDAD } from '../data/temporada';
 import { STORE_CONFIG, CATEGORIES } from '../data/catalog';
 import logoImg from '../assets/logo.jpg';
 
@@ -130,6 +133,9 @@ export default function Navbar({
                 alt="G.P.S Distribuciones Logo" 
                 className="w-9 h-9 sm:w-12 sm:h-12 md:w-14 md:h-14 rounded-full object-cover border-2 border-amber-400 shadow-xs"
               />
+              {NAVIDAD && (
+                <SantaHat className="absolute -top-2.5 -left-2 w-7 sm:w-9 md:w-10 -rotate-[24deg] drop-shadow-sm" />
+              )}
             </div>
             <div className="min-w-0">
               <div className="flex items-center gap-1">
@@ -371,6 +377,7 @@ export default function Navbar({
 
         </div>
       </nav>
+      {NAVIDAD && <ChristmasLights />}
     </header>
   );
 }

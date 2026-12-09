@@ -42,3 +42,40 @@
   -ms-overflow-style: none;
   scrollbar-width: none;
 }
+
+/* ---- Navidad: guirnalda de luces ---- */
+.xmas-bulb {
+  filter: drop-shadow(0 0 3px var(--bulb));
+  animation: xmas-twinkle 3.2s ease-in-out infinite;
+}
+
+@keyframes xmas-twinkle {
+  0%, 100% { opacity: 1; }
+  50% { opacity: 0.35; filter: none; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .xmas-bulb { animation: none; }
+}
+
+.xmas-swing {
+  transform-origin: top center;
+  animation: xmas-swing 4.5s ease-in-out infinite;
+}
+@keyframes xmas-swing {
+  0%, 100% { transform: rotate(-4deg); }
+  50% { transform: rotate(4deg); }
+}
+.xmas-flake {
+  animation-name: xmas-fall;
+  animation-timing-function: linear;
+  animation-iteration-count: infinite;
+}
+@keyframes xmas-fall {
+  from { transform: translate3d(0, -10px, 0); }
+  to { transform: translate3d(var(--drift), 480px, 0); }
+}
+@media (prefers-reduced-motion: reduce) {
+  .xmas-swing, .xmas-flake { animation: none; }
+  .xmas-flake { display: none; }
+}
