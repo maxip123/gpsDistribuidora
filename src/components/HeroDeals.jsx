@@ -56,7 +56,7 @@ export default function HeroDeals({
           <div className={`inline-flex items-center gap-2 ${CHIP} border rounded-xl px-3 py-1.5 sm:py-2`}>
             <Calendar className="w-3.5 h-3.5 text-blue-400 shrink-0" />
             <span className="text-slate-400 text-[10px] sm:text-xs font-semibold uppercase tracking-wider">Válida del</span>
-            <span className="text-slate-100 text-xs sm:text-sm font-bold tracking-tight">7 al 12 de Diciembre</span>
+            <span className="text-slate-100 text-xs sm:text-sm font-bold tracking-tight">14 al 19 de Diciembre</span>
           </div>
 
           {/* Clean highlights */}
@@ -80,6 +80,7 @@ export default function HeroDeals({
           {/* Action buttons */}
           <div className="flex flex-wrap items-center gap-2.5 pt-2">
             <button
+              style={{ display: 'none' }}
               onClick={() => {
                 const el = document.getElementById('ofertas-diarias');
                 if (el) el.scrollIntoView({ behavior: 'smooth' });

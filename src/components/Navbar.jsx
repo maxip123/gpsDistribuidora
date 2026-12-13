@@ -259,6 +259,7 @@ export default function Navbar({
           >
             {/* Direct button to Daily Offers Carousel */}
             <button
+              style={{ display: 'none' }}
               onClick={() => {
                 const el = document.getElementById('ofertas-diarias');
                 if (el) {
@@ -302,7 +303,7 @@ export default function Navbar({
                         ? 'bg-white/25 text-white'
                         : 'bg-rose-200 text-rose-900'
                     }`}>
-                      07 DIC-12 DIC
+                      14 DIC-19 DIC
                     </span>
                     <span className={`text-[10px] sm:text-[10.5px] font-extrabold px-1.5 py-0.2 rounded-full shrink-0 ${
                       isSelected
