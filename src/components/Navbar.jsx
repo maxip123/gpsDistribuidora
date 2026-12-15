@@ -259,7 +259,6 @@ export default function Navbar({
           >
             {/* Direct button to Daily Offers Carousel */}
             <button
-              style={{ display: 'none' }}
               onClick={() => {
                 const el = document.getElementById('ofertas-diarias');
                 if (el) {
@@ -272,7 +271,7 @@ export default function Navbar({
               <Zap className="w-3.5 h-3.5 text-amber-600 fill-amber-500 shrink-0" />
               <span>Ofertas Comprá Ahora</span>
               <span className="text-[10px] font-bold uppercase px-1.5 py-0.2 rounded-md bg-amber-200 text-amber-900">
-                09 DIC-13 DIC
+                14 DIC-20 DIC
               </span>
             </button>
 

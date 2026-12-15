@@ -81,11 +81,8 @@ export default function App() {
               onExploreClick={handleScrollToCatalog}
               totalOffersCount={totalOffersCount}
             />
-            {/* Daily Offers Carousel (9 al 13 de Diciembre) */}
-            {/* Oculto hasta que lleguen los flyers nuevos: sacar el display none */}
-            <div style={{ display: 'none' }}>
-              <DailyOffersCarousel />
-            </div>
+            {/* Daily Offers Carousel (14 al 20 de Diciembre) */}
+            <DailyOffersCarousel />
           </>
         )}
 
