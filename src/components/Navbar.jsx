@@ -271,7 +271,7 @@ export default function Navbar({
               <Zap className="w-3.5 h-3.5 text-amber-600 fill-amber-500 shrink-0" />
               <span>Ofertas Comprá Ahora</span>
               <span className="text-[10px] font-bold uppercase px-1.5 py-0.2 rounded-md bg-amber-200 text-amber-900">
-                14 DIC-20 DIC
+                25 DIC-27 DIC
               </span>
             </button>
 
@@ -302,7 +302,7 @@ export default function Navbar({
                         ? 'bg-white/25 text-white'
                         : 'bg-rose-200 text-rose-900'
                     }`}>
-                      14 DIC-19 DIC
+                      21 DIC-26 DIC
                     </span>
                     <span className={`text-[10px] sm:text-[10.5px] font-extrabold px-1.5 py-0.2 rounded-full shrink-0 ${
                       isSelected

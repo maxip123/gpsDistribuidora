@@ -27,7 +27,7 @@ const RAW_CATEGORIES = [
 ];
 
 export const PRODUCTS = [
-  // ── COMBO PROMOCIONAL: CUBIERTOS (AJO + PESTO + PICANTE) (14 AL 19 DIC) ─
+  // ── COMBO PROMOCIONAL: CUBIERTOS (AJO + PESTO + PICANTE) (21 AL 26 DIC) ─
   {
     id: 200,
     isCombo: true,
@@ -59,7 +59,7 @@ export const PRODUCTS = [
     searchKeywords: "super combo hellmanns aderezos ajo pesto picante 250gr cuchillo tenedor cubiertos regalo promo unilever almacen"
   },
 
-  // ── COMBO PROMOCIONAL: X5 MMM + CUCARACHA (14 AL 19 DIC) ─────────
+  // ── COMBO PROMOCIONAL: X5 MMM + CUCARACHA (21 AL 26 DIC) ─────────
   {
     id: 342,
     isCombo: true,
@@ -90,7 +90,7 @@ export const PRODUCTS = [
     searchKeywords: "x5 insecticida mmm 360ml cucaracha 360cc repelente naranja 170cc regalo limpieza oferta especial"
   },
 
-  // ── OFERTA SEMANAL: ESPECIAL BIC (14 AL 19 DIC) ──────────────────
+  // ── OFERTA SEMANAL: ESPECIAL BIC (21 AL 26 DIC) ──────────────────
   {
     id: 320,
     cod: "BIC-COMF3-VER-AZU",
@@ -196,7 +196,7 @@ export const PRODUCTS = [
     searchKeywords: "encendedores bic bx7 50u poquet encendedor 28% descuento bazar varios oferta semanal"
   },
 
-  // ── OFERTA SEMANAL: ESPECIAL UNILEVER (14 AL 19 DIC) ─────────────
+  // ── OFERTA SEMANAL: ESPECIAL UNILEVER (21 AL 26 DIC) ─────────────
   {
     id: 394,
     cod: "FANACOA-KETCHUP-250",
@@ -269,7 +269,7 @@ export const PRODUCTS = [
     searchKeywords: "hellmanns aderezo bacon 250gr asado regalo unilever almacen oferta especial"
   },
 
-  // ── OFERTA ESPECIAL (14 AL 19 DIC) ───────────────────────────────
+  // ── OFERTA ESPECIAL (21 AL 26 DIC) ───────────────────────────────
   {
     id: 374,
     cod: "SUAVE-930-SURT",
